@@ -1,0 +1,478 @@
+/* -------------------------------  1. Global Styles & Variables --------------------------------*/
+body {
+  font-family: "inter", sans-serif;
+  background-color: #fbfcfd;
+  margin: 0;
+  padding: 0;
+}
+
+/* ----------------------------------------  2. Hero Section   ----------------------------------- */
+.hero,
+.membership-form,
+.testimonials,
+.why-choose-us {
+  width: 100%;
+  height: auto;
+  text-align: center;
+  padding: 10px 10px;
+}
+
+.container {
+  width: 80%;
+  margin: 20px auto;
+  padding: 10px 10px;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  text-align: left;
+  width: 70%;
+  margin-bottom: 20px;
+  color: #111827;
+  margin-left: 20%;
+}
+.hero-content p {
+  color: #4b5563;
+  width: 80%;
+  font-size: 20px;
+  line-height: 1.5;
+  margin-left: 20%;
+  margin-bottom: 20px;
+}
+
+.hero-content {
+  width: 50%;
+  margin: 20px auto;
+  float: left;
+  text-align: left;
+}
+
+.btn {
+  width: auto;
+  padding: 20px 20px;
+  float: left;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-right: 10px;
+}
+.btn-primary {
+  background-color: #000000;
+  color: white;
+  margin-left: 20%;
+}
+.btn-secondary {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 16px;
+  margin: 50px auto;
+}
+
+/* ---------------------------------------- 3. why-choose-us ------------------------------------- */
+
+.title {
+  text-align: center;
+  font-size: 30px;
+  margin: 10px auto;
+  padding: 10px 10px;
+  width: 80%;
+}
+
+.title p {
+  font-size: 20px;
+  width: 60%;
+  height: auto;
+  line-height: 1.5;
+  margin: 10px auto;
+  color: #4b5563;
+}
+
+.card {
+  width: 30%;
+  height: auto;
+  padding: 10px 0;
+  float: left;
+  margin: 1%;
+  border-radius: 20px;
+  border: 2px solid;
+  text-align: center;
+}
+
+.card h3,
+.card p {
+  text-align: center;
+  margin: 10px auto;
+  padding: 10px 10px;
+  width: 80%;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 20px 20px;
+}
+
+.benefits-cards,
+.reviews {
+  width: 85%;
+  height: auto;
+  margin: 20px auto;
+  padding: 10px 10px;
+}
+
+.outer-square {
+  width: 32px;
+  height: 32px;
+  background-color: #2196f3;
+  border-radius: 10px;
+  margin: 20px auto;
+  padding: 12px;
+}
+
+.inner-square {
+  background-color: #ffffff;
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  margin: 1px auto;
+}
+
+#card2 .outer-square {
+  background-color: #4caf50;
+}
+
+#card3 .outer-square {
+  background-color: #9c27b0;
+}
+
+#card2 .inner-square {
+  border-radius: 50%;
+}
+
+#card1 {
+  background-color: #dbeafe;
+  border-color: #dbeafe;
+}
+
+#card2 {
+  background-color: #d0fae5;
+  border-color: #d0fae5;
+}
+
+#card3 {
+  background-color: #f3e8ff;
+  border-color: #f3e8ff;
+}
+
+.more-benefits {
+  width: 84%;
+  margin: 50px auto;
+}
+
+.more-benefits .benefits-img {
+  width: 48%;
+  float: left;
+}
+
+.benefits-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  margin: 1%;
+  float: left;
+}
+
+.more-benefits .content {
+  width: 48%;
+  text-align: left;
+  float: right;
+}
+
+.more-benefits .content h3 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 10px 0 20px 0;
+}
+
+.content .benefit-item {
+  width: 5px;
+  height: 70px;
+  background-color: #000000;
+  float: left;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.benefit-text {
+  float: left;
+  width: 85%;
+}
+
+.benefit-text h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.benefit-text p {
+  margin: 5px 0 20px 0;
+  color: #374151;
+}
+
+/* ------------------------------------ 4. testimonials  ---------------------------------------- */
+
+.testimonials {
+  background-color: #f1f5f9;
+}
+.reviews .card {
+  padding: 20px 5px;
+  text-align: left;
+}
+
+#review1 {
+  background-color: #eff6ff;
+  border: 1px solid #eff6ff;
+}
+
+#review2 {
+  background-color: #ecfdf5;
+  border: 1px solid #ecfdf5;
+}
+
+#review3 {
+  background-color: #faf5ff;
+  border: 1px solid #faf5ff;
+}
+
+.card-header {
+  width: 90%;
+  height: 30%;
+  float: left;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  margin-left: 30px;
+}
+
+.author-image img {
+  width: 60px;
+  height: 60px;
+  float: left;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.author-info h4 {
+  float: left;
+  width: 50%;
+  height: 15%;
+  margin: 5px 0 5px 0;
+  font-size: 18px;
+}
+
+.author-info span {
+  float: left;
+  width: 50%;
+  height: 15%;
+  font-size: 14px;
+  color: #666;
+}
+
+.card-body p {
+  margin-right: 30px;
+  margin-left: 20px;
+  text-align: left;
+  color: #555;
+}
+
+.statistics {
+  background-color: #f1f5f9;
+  border: 1px solid #a7a3a3;
+  border-radius: 20px;
+  padding: 30px;
+  width: 79%;
+  height: auto;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.stat-item {
+  float: left;
+  width: 23%;
+  height: auto;
+  margin: 1%;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.stat-item h2 {
+  margin: 20px 0 5px 0;
+  font-size: 36px;
+  color: #333;
+}
+
+.stat-item p {
+  margin: 0;
+  color: #555;
+  font-size: 16px;
+}
+
+/* ----------------------------------------- 5. membership-form  --------------------------------- */
+
+form {
+  width: 60%;
+  margin: 20px auto;
+  padding: 30px;
+  background-color: #f1f5f9;
+  border-radius: 10px;
+}
+
+.first-name,
+.last-name {
+  float: left;
+  width: 45%;
+  margin-right: 4%;
+  margin-top: 2%;
+}
+
+select,
+input,
+textarea,
+button,
+option {
+  width: 94%;
+  padding: 16px 24px;
+  margin: 10px 30px 0 30px;
+  border-radius: 5px;
+  border: 1px solid #a7a3a3;
+  font-size: 20px;
+  background-color: #f9fafb;
+}
+
+option {
+  padding: 10px;
+}
+
+input {
+  width: 89%;
+  color: #000000;
+}
+
+label {
+  font-size: 20px;
+  margin-left: 30px;
+  color: #000000;
+  float: left;
+}
+
+textarea {
+  width: 89%;
+  text-align: left;
+  color: #000000;
+}
+::placeholder {
+  color: #d1d5dc;
+}
+
+.email,
+.phone,
+.membership,
+.fitness-goals {
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+button {
+  width: 94.5%;
+  background-color: #000000;
+  color: white;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+/*-------------------------------------------- 6. Footer  ---------------------------------------*/
+
+.site-footer {
+  background-color: #111827;
+  color: #d1d5db;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.footer-top,
+.footer-bottom {
+  width: 80%;
+  margin: auto;
+  padding-top: 40px;
+}
+.about p,
+a {
+  font-size: 17px;
+  line-height: 1.5;
+  margin-left: 10px;
+  color: #f9fafb;
+}
+
+.footer-top h3 {
+  color: #ffffff;
+  font-size: 30px;
+  margin-left: 10px;
+}
+.footer-bottom {
+  padding-top: 5px;
+}
+.about {
+  width: 45%;
+  text-align: left;
+  float: left;
+  font-size: 20px;
+}
+.footer-col {
+  float: left;
+  width: 25%;
+  padding: 15px 15px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.footer-col h4 {
+  font-size: 18px;
+  margin-left: 10px;
+  color: #ffffff;
+}
+
+.footer-col p {
+  margin-left: 10px;
+  line-height: 1.7;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-divider {
+  width: 80%;
+  height: 1px;
+  background-color: #374151;
+  margin: auto;
+}
+
+.copyright {
+  float: left;
+  font-size: 12px;
+}
+
+.legal-links {
+  float: right;
+  margin-left: 20px;
+}
+
+.legal-links a {
+  margin-left: 20px;
+  font-size: 12px;
+}
